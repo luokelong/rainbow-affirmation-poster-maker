@@ -1,0 +1,6 @@
+{
+  "name": "Rainbow Affirmation Poster Maker",
+  "description": "Create custom 7-band curved rainbow affirmation wall art posters in 100% vector PDF format for US Letter and A4 printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
