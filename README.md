@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Rainbow Affirmation Poster Maker
 
 Create frame-ready, 100% vector rainbow affirmation wall art posters right in your browser—no design software required. **Rainbow Affirmation Poster Maker** lets you customize all seven curved rainbow arches with encouraging daily affirmations, switch between curated quote packs and four print themes in real time, optionally add a child's name or classroom dedication, and download a razor-sharp US Letter or A4 PDF ready to frame or hang.
